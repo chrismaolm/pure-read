@@ -1,0 +1,6 @@
+{
+  "name": "Lumea Scribe",
+  "description": "A magic writing experience app where AI is a true thought partner and collaborator in your writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
